@@ -75,3 +75,4 @@ Yes. Open the Record panel, choose WAV or AIFF, and start recording from the Ses
 Serato, Scratch Live, and Rane are trademarks of their respective owners. This page covers the Windows release of Serato Scratch Live and its interaction with supported timecode hardware; interface availability depends on the Rane SL driver line.
 
 <!-- m:96675b693f -->
+
